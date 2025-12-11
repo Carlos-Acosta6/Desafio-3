@@ -1,0 +1,186 @@
+hmtl {
+    font-size: 62.5%;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #E7EEF8;
+    padding: 50px 40px;
+}
+
+.container {
+    display: grid;
+    max-width: 1200px;
+    grid-template-columns: 1fr;
+    background-color: white;
+    border-radius: 8px;
+
+}
+
+h2 {
+    font-size: 1.5rem;
+    font-weight: 450;
+    letter-spacing: .5px;
+    margin-bottom: 20px;
+}
+
+.contenido-1,
+.contenido-2,
+.contenido-3 {
+    padding: 25px 20px;
+}
+
+.contenido-1 h2 {
+    color: #2AB3AE;
+}
+
+.contenido-1 .especial {
+    font-size: 1.1rem;
+    color: #BFCC4B;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.contenido-1 p {
+    color: #494E5C;
+    font-size: .9rem;
+    line-height: 1.7;
+
+}
+
+/*CONTENIDO 2*/
+
+.contenido-2 {
+    color: white;
+    background-color: #289B98;
+}
+
+.precio {
+    display: flex;
+    align-items: center;
+    column-gap: .8rem;
+}
+
+.precio h1 {
+    font-size: 2.5rem;
+    font-weight: 520;
+}
+
+.precio p {
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.7)
+}
+
+
+.contenido-2>p {
+    font-size: 1.1rem;
+    font-weight: 350;
+    margin-bottom: 30px;
+}
+
+.contenido-2 a {
+    display: block;
+    font-size: 1rem;
+    text-align: center;
+    background-color: #BFCC4B;
+    padding: 15px 0;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+}
+
+/*CONTENIDO 3*/
+
+.contenido-3 {
+    background-color: #3FC3C0;
+    color: white;
+    border-radius: 0 0 8px 8px;
+}
+
+
+.contenido-3 ul {
+    list-style: none;
+}
+
+.contenido-3 li {
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.7;
+}
+
+@media screen and (min-width: 481px) {
+
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contenido-1 {
+        grid-column: 1 / span 2;
+
+    }
+
+    .contenido-2 {
+        grid-column: 1;
+        grid-row: 2;
+
+        border-radius: 0 0 0 8px;
+    }
+
+    .contenido-3 {
+        grid-column: 2;
+        grid-row: 2;
+
+        border-radius: 0 0 8px 0;
+    }
+
+}
+
+@media screen and (min-width:1025px) {
+
+    .contenido-1,
+    .contenido-2,
+    .contenido-3 {
+        padding: 45px 75px;
+    }
+
+    /*CONTENIDO 1*/
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    .contenido-1 .especial {
+        font-size: 1.4rem;
+    }
+
+    .contenido-1 p {
+        font-size: 1rem;
+    }
+
+    /*CONTENIDO 2*/
+
+    .precio h1 {
+        font-size: 2.7rem;
+    }
+
+    .precio p {
+        font-size: 1.2rem;
+    }
+
+
+
+
+
+
+
+
+}
